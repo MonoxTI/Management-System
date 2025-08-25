@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Issues Tracker App", "Issues Tracker App\Issues Tracker App.csproj", "{83C3EE31-B74B-4552-9291-F22A92370C92}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{83C3EE31-B74B-4552-9291-F22A92370C92}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{83C3EE31-B74B-4552-9291-F22A92370C92}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{83C3EE31-B74B-4552-9291-F22A92370C92}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{83C3EE31-B74B-4552-9291-F22A92370C92}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
